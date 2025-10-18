@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>upload</title>
+  
+</head>
+
+<body
+style="display:flex;justify-content:center;align-items:center;height:100vh;gap:20px;"
+>
+  <form method="POST" action="/upload" enctype="multipart/form-data" id="form">
+    
+    <input 
+      name="password"
+      placeholder="password"
+      type="password"
+    />
+    
+    <br />
+    <br />
+    <br />
+    
+    <label
+    for="file"
+    style="padding:10px;background:royalblue;color:white;border-radius:10px;"
+    >upload</label>
+    <input 
+    type="file"
+    id="file"
+    name="file"
+    style="display:none"
+    required
+    />
+  </form>
+  
+  <script>
+    document.getElementById("file").addEventListener("change",() => {
+      document.getElementById("form").submit()
+    })
+  </script>
+  
+</body>
+
+</html>
